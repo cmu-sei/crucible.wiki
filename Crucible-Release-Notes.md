@@ -4,7 +4,7 @@
 Welcome to the Crucible stack. This document contains the release notes for Crucible and its applications. Notes are grouped according to the application (**Alloy**, **Caster**, **Player**, **Steamfitter**, etc.); and type (**Enhancement**, **Fix**, or **Known Issue**).
 
 ## Alloy
-- Alloy API Release Notes
+- [Alloy API Release Notes](https://github.com/cmu-sei/crucible/wiki/Alloy-API-Release-Notes)
 - Alloy UI Release Notes
 
 ## Caster
