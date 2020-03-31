@@ -1,5 +1,3 @@
-# Alloy UI Release Notes
-
 ## Version 1.0.4
 >Version 1.0.4 requires Alloy.Api version 1.0.3 or later.
 
