@@ -1,0 +1,44 @@
+# Alloy UI Release Notes
+
+## Version 1.0.4
+>Version 1.0.4 requires Alloy.Api version 1.0.3 or later.
+
+### Enhancement Details
+
+- When **Definitions** are created, they are only visible to Content Developers and System Administrators. Checking **Publish for Use** makes them visible to all users.
+- Definitions now use Dynamic Hosts only when Use Dynamic Hosts is checked.
+
+### Fix Details
+
+There are no fix details to report in version 1.0.4.
+### Known Issues
+
+There are no known issues to report in version 1.0.4.
+
+## Version 1.0.3
+
+### Enhancement Details 
+- Added the ability to lookup the dashboard for an Implementation by `exerciseId`.
+- Added menu item to return to **My Labs** list page from lab info page.
+- Added Redeploy Lab button on the Lab dashboard page.
+- Upgraded to Angular 9.0.2.
+
+### Fix Details 
+There are no fix details to report in version 1.0.3.
+
+### Known Issues
+There are no known issues to report in version 1.0.3.
+
+## Version 1.0.1
+
+### Enhancement Details 
+Added **Administration** section that allows managing Implementations and Definitions.
+
+### Fix Details 
+There are no fix details to report in version 1.0.1.
+
+### Known Issues
+There are no known issues to report in version 1.0.1.
+## Version 1.0.0
+
+Initial release.
