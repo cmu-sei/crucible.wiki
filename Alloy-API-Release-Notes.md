@@ -1,0 +1,36 @@
+<!--- ### Enhancement Details ### Fix Details ### Known Issues Detected --->
+# Alloy API Release Notes
+
+## Version 1.0.3
+
+### Enhancement Details
+- When Definitions are created, they are only visible to Content Developers and System Admins. Checking **Publish for Use** makes them visible to all users.
+- Definitions now use Dynamic Hosts only when **Use Dynamic Hosts** is checked.
+
+### Fix Details
+
+There are no fix details to report in version 1.0.3.
+
+### Known Issues
+
+There are no known issues to report in version 1.0.3.
+
+## Version 1.0.2
+
+> Alloy version 1.0.2 requires caster.api version 1.1.1 or later for some features. 
+### Enhancement Details 
+- Added `/implementations/{id}/redeploy` endpoint to redeploy the Caster Workspace of a running Implementation (requires caster.api version 1.1.1).
+- Added `exerciseId` to created Steamfitter session.
+
+### Fix Details 
+Fixed crash on Implementation launch and end when no Caster Directory is specified in the Definition.
+
+### Known Issues
+
+There are no known issues to report in version 1.0.2.
+## Version 1.0.1
+> Alloy API version 1.0.1 requires caster.api version 1.1.0 or later. 
+
+All Caster Workspaces are now created with the `DynamicHost` field set to `true`. This functionality ***must*** be configured in Caster or Alloy labs will ***not*** work. For additional details, see the Caster documentation.
+## Version 1.0.0
+Initial release.
