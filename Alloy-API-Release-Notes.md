@@ -1,6 +1,4 @@
 <!--- ### Enhancement Details ### Fix Details ### Known Issues Detected --->
-# Alloy API Release Notes
-
 ## Version 1.0.3
 
 ### Enhancement Details
