@@ -18,4 +18,4 @@ Welcome to the Crucible stack. This document contains the release notes for Cruc
 
 ## Steamfitter
 - [Steamfitter API Release Notes](https://github.com/cmu-sei/crucible/wiki/Steamfitter-API-Release-Notes)
-- [Steamfitter Web Release Notes](
+- [Steamfitter Web Release Notes](https://github.com/cmu-sei/crucible/wiki/Steamfitter-Web-Release-Notes)
