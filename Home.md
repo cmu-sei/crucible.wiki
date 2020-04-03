@@ -1,8 +1,8 @@
-# Crucible
+## Crucible
 
 Developed by Carnegie Mellon University's Software Engineering Institute (SEI), Crucible is a modular framework for creating, deploying, and managing virtual environments to support training, education, and exercises.
 
-## Crucible Stack
+### Crucible Stack
 
 Within the Crucible stack are the following applications:
 
