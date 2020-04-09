@@ -1,4 +1,6 @@
-Caster is the primary deployment component of the Crucible stack. Caster is built around [Terraform](https://www.terraform.io/), an open source Infrastructure as Code tool. 
+﻿# Caster Quick Start
+
+Caster is the primary deployment component of the Crucible simulation framework. Caster is built around [Terraform](https://www.terraform.io/), an open source Infrastructure as Code tool. 
 
 Caster is meant to provide a web interface that gives exercise developers a powerful and flexible way to create, share, and manage topology configurations. 
 
@@ -66,7 +68,7 @@ For example, a large deployment like a Cyber Flag might have a top-level directo
 
 ## Caster and Player Integration
 
-Caster is a standalone application and is not dependent upon Player or the other Crucible applications in the stack. However, there are some integrations that are desirable when using the components together. One natural integration is assigning Caster deployed virtual machines to teams within Player. This is done  by setting the `guestinfo.teamId` property of a `vsphere_virtual_machine` resource's `extra_config` setting to the `Id` of the Player Team. After each run, Caster will look for this property and register the virtual machine with the specified Team.
+Caster is a standalone application and is not dependent upon Player or the other Crucible applications in the framework. However, there are some integrations that are desirable when using the components together. One natural integration is assigning Caster deployed virtual machines to teams within Player. This is done  by setting the `guestinfo.teamId` property of a `vsphere_virtual_machine` resource's `extra_config` setting to the `Id` of the Player Team. After each run, Caster will look for this property and register the virtual machine with the specified Team.
 >**Note:** Terraform reboots a virtual machine if any of its `extra_config` properties are changed, including `guestinfo` variables. 
 
 ## Dynamic Hosts (On-Demand Exercise functionality)
