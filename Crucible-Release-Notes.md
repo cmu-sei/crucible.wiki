@@ -1,4 +1,3 @@
-<!--- Crucible release notes landing page. --->
 # What's New
 
 Welcome to the Crucible simulation framework. This document contains the release notes for Crucible and its applications. Notes are grouped according to the application (**Alloy**, **Caster**, **Player**, **Steamfitter**, etc.); and type (**Enhancement**, **Fix**, or **Known Issue**).
