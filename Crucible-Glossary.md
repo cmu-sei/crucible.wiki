@@ -63,7 +63,6 @@ A short collection of specialized terms related to the Crucible simulation frame
 - **Result:** A single output that is generated when executing a task against a single topology resource such as a single VM.  The *result* indicates success or failure and typically includes some text describing the outcome.
 - **Scenario:** 
 - **Scenario template:**  Groupings of predefined tasks that can be used to create scenarios on demand.
-- **Session:** 
 - **Task:** An action or command that can be executed against one or more topology resources (for example, VM's).
 
 ## Other Terms
