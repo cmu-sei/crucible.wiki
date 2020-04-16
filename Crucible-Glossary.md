@@ -53,9 +53,11 @@ A short collection of specialized terms related to the Crucible simulation frame
 
 ## Roles
 
+Each application in the Crucible framework has its own roles. Roles are not always the same across the framework. For example, you could be an _administrator_ in Player, but not in Caster or Steamfitter.  
+
 - **Authenticated user:** An individual who is authenticated by Crucible's Identity Server authentication system.
-- **Content developer:**
-- **System administrator:**
+- **Content developer:** An authenticated user who has permissions to create content in a Crucible application.
+- **System administrator:** An authenticated user who has full permissions to perform _all_ actions within a Crucible application.
 
 ## Steamfitter Terms
 
