@@ -1,4 +1,19 @@
 <!--- ### Enhancement Details ### Fix Details ### Known Issues Detected --->
+
+## Version 1.0.4
+
+### Enhancement Details
+
+- Added error messaging that gets displayed when Alloy has a failed lab deploy.
+- Added `view_id` to Caster variables list. This value is currently the same as `exercise_id`, which has been deprecated. 
+
+### Fix Details
+
+There are no fix details to report in version 1.0.4.
+
+### Known Issues
+There are no known issues to report in version 1.0.4.
+
 ## Version 1.0.3
 
 ### Enhancement Details
