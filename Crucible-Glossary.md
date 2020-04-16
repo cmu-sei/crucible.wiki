@@ -2,9 +2,8 @@ A short collection of specialized terms related to the Crucible simulation frame
 
 ## Alloy Terms
 
-- **Event**: Created by the event template, the implementation is the actual running of a labs, on-demand exercise, or exercise.
+- **Event**: Created by the event template, the implementation is the actual running of a simulation.
 - **Event template**: Used to associate one or more of the individual Crucible applications, including a Player view template, Caster directory, and Steamfitter scenario template. When an event template is launched, a new event is created.
-- **Labs:** In Alloy, the list of event templates and labs available to the user.
 - **Launch:** The view of a specific definition or lab.  Here, the user can Launch an implementation if no active implementation exists for this user and definition combination.  If an active implementation already exists, then the user can open it in Player or end it.
 
 ## Caster Terms
@@ -61,9 +60,9 @@ A short collection of specialized terms related to the Crucible simulation frame
 ## Steamfitter Terms
 
 - **Result:** A single output that is generated when executing a task against a single topology resource such as a single VM.  The *result* indicates success or failure and typically includes some text describing the outcome.
-- **Scenario:** 
+- **Scenario:** Groupings of predefined tasks that can be executed against a view's VMs. 
 - **Scenario template:**  Groupings of predefined tasks that can be used to create scenarios on demand.
-- **Task:** An action or command that can be executed against one or more topology resources (for example, VM's).
+- **Task:** An action or command that can be executed against one or more topology resources (for example, VMs).
 
 ## Other Terms
 
