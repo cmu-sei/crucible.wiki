@@ -1,4 +1,4 @@
-## Version 1.1.5
+## Version [1.1.5](https://github.com/cmu-sei/crucible/releases/tag/steamfitter-api-1.1.5)
 
 ### Enhancement Details
 
