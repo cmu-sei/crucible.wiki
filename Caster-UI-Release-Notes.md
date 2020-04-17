@@ -1,3 +1,20 @@
+## Version 1.2.5
+
+### Enhancement Details
+
+- Added the ability to export exercises, directories, and files.
+- Updated icons to Font Awesome.
+- Crucible-wide renaming of certain terminology.
+
+### Fix Details
+
+- Fixed an issue where the UI entered an infinite loop upon loading an empty file.
+- Fixed an issue where using the revert feature wasn't saving the proper content.
+
+### Known Issues
+
+There are no known issues to report in version 1.2.5.
+
 ## Version 1.2.3
 
 ### Enhancement Details
