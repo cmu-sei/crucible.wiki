@@ -1,6 +1,6 @@
 <!--- ### Enhancement Details ### Fix Details ### Known Issues Detected --->
 
-## Version 1.0.4
+## Version [1.0.4](https://github.com/cmu-sei/crucible/releases/tag/alloy-api-1.0.4)
 
 ### Enhancement Details
 
