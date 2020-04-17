@@ -7,7 +7,7 @@
 
 ### Fix Details
 
-Fixed an issue where Stackstorm token expired causing a failure in querying Stackstorm.
+- Fixed an issue where Stackstorm token expired causing a failure in querying Stackstorm.
 
 ### Known Issues
 
