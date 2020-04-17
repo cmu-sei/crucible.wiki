@@ -1,4 +1,4 @@
-## Version 1.0.5
+## Version [1.0.5](https://github.com/cmu-sei/crucible/wiki/Alloy-UI-Release-Notes)
 
 ### Enhancement Details
 
