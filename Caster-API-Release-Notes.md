@@ -1,3 +1,19 @@
+## Version 1.1.6
+
+### Enhancement Details
+
+- Added the ability to export exercises, directories, and files.
+- Added the ability to import exercises, directories, and files.
+
+### Fix Details
+
+- Fixed an issue where having a space in a resource address caused an error.
+- Fixed always seeing 0 machines added when parsing plan output.
+
+### Known Issues
+
+There are no known issues to report in version 1.1.6.
+
 ## Version 1.1.4
 
 ### Enhancement Details
