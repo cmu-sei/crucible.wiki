@@ -1,4 +1,4 @@
-## Version [https://github.com/cmu-sei/crucible/tree/caster-api-1.1.6](1.1.6)
+## Version [1.1.6](https://github.com/cmu-sei/crucible/tree/caster-api-1.1.6)
 
 ### Enhancement Details
 
