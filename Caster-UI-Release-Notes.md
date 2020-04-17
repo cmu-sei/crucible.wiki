@@ -1,4 +1,4 @@
-## Version 1.2.5
+## Version [1.2.5](https://github.com/cmu-sei/crucible/releases/tag/caster-ui-1.2.5)
 
 ### Enhancement Details
 
