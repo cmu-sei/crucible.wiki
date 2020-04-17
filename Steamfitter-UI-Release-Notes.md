@@ -1,4 +1,4 @@
-## Version 1.0.3
+## Version [1.0.3](https://github.com/cmu-sei/crucible/wiki/Steamfitter-UI-Release-Notes)
 
 ### Enhancement Details
 
