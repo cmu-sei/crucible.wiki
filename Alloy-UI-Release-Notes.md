@@ -1,3 +1,20 @@
+## Version 1.0.5
+
+### Enhancement Details
+
+- Content developer view now populates exercises, directories, and scenarios in drop-down menus instead of requiring a `GUID`.
+- Added error messaging that gets displayed when lab deploy fails.
+- Crucible-wide renaming of certain nouns and verbs.
+- Added content developers to list of super users.
+
+### Fix Details
+
+- Fixed an issue where initial values were not set properly when editing an event.
+
+### Known Issues
+
+There are no known issues to report in version 1.0.5.
+
 ## Version 1.0.4
 >Version 1.0.4 requires Alloy.Api version 1.0.3 or later.
 
@@ -9,6 +26,7 @@
 ### Fix Details
 
 There are no fix details to report in version 1.0.4.
+
 ### Known Issues
 
 There are no known issues to report in version 1.0.4.
