@@ -1,3 +1,18 @@
+## Version 1.1.5
+
+### Enhancement Details
+
+- Added the ability to copy dispatch tasks.
+- Query Stackstorm for a list of VMs when starting a session.
+
+### Fix Details
+
+Fixed an issue where Stackstorm token expired causing a failure in querying Stackstorm.
+
+### Known Issues
+
+There are no known issues to report in version 1.1.5.
+
 ## Version 1.1.3
 
 ### Enhancement Details
