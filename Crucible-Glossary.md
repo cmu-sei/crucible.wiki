@@ -49,6 +49,8 @@ A short collection of specialized terms related to the Crucible simulation frame
 - **Permission:** A key/value pair that can be created and used by any application given permission within the system. A permission can be assigned to a user or a team. Some permissions such as system admin are read-only.
 - **Role:** A set of permissions that can be grouped together and assigned to a user or team.
 - **Team:** A group of users who are associated with a view.
+- **User:** A _user_ who is identified in an Identity Server configured for the Player system is automatically added into Player upon the first login.  In addition, users can be pre-loaded into Player using the Player API. 
+> **Note:**  **IdentityServer4** is an **OAuth 2.0** framework that is used by the Software Engineering Institute to authenticate users.  Some Identity servers are configured to authenticate using CAC cards while others are user/password based - depending upon the location of the system.
 - **View:** The collection of content that a user is allowed to interact with during a cyber simulation.
 - **View Template:** The settings associated with building a view.  A view template can be edited, cloned, or deleted.
 
