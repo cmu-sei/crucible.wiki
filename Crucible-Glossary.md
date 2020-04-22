@@ -51,7 +51,7 @@ For applications that are used often but require slight modifications such as UR
 - **Role:** A set of permissions that can be grouped together and assigned to a user or team.
 - **Team:** A group of logged in users who are associated with a view. Each team can be configured to view a particular set of applications and be granted team-level roles/permissions.
 - **User:** A _user_ who is identified in an Identity Server configured for the Player system is automatically added into Player upon the first login.  In addition, users can be pre-loaded into Player using the Player API. 
->**Note:**  **IdentityServer4** is an **OAuth 2.0** framework that is used by the Software Engineering Institute to authenticate users.  Some Identity servers are configured to authenticate using CAC cards while others are user/password based - depending upon the location of the system.
+   >**Note:**  **IdentityServer4** is an **OAuth 2.0** framework that is used by the Software Engineering Institute to authenticate users.  Some Identity servers are configured to authenticate using CAC cards while others are user/password based - depending upon the location of the system.
 - **View:** The collection of content that a user is allowed to interact with during a cyber simulation.
 - **View Template:** The settings associated with building a view.  A view template can be edited, cloned, or deleted.
 
