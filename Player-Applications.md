@@ -9,6 +9,13 @@ Every Exercise in Player contains *applications*.  Applications are served elsew
 
 The **VM List** is set up to provide links to any virtual machines that the user has permission to view. The tabular system allows the VM to be opened within a tab on the same screen or popped out into a new browser tab using the icon.
 
+### Player VM Console application
+
+- Load VMware consoles
+- Power On/Off VMs
+- Copy/Paste
+- Send files/Mount ISOs
+
 ## Help desk using osTicket 
 
 **osTicket** (https://osticket.com/), a widely-used open source support ticket system can be configured and deployed for an exercise.
