@@ -44,6 +44,7 @@ A short collection of specialized terms related to the Crucible simulation frame
 
 - **Application:**  A website that a user in a view can open within the view or a separate browser tab. See [Player Applications](https://github.com/cmu-sei/crucible/wiki/Player-Applications) for more information.
 - **Application Template:** The settings associated with an application that is added to a team's view.  An application template can be created for common apps that are added to a view with default settings that an administrator can override if needed.
+- **Focused Application Panel:** The focused app panel displays the selected application in an iFrame. The iFrame points to the URL specified by the _application template_.  The application within the focused app panel is responsible for authentication and content. Player displays content but has no control of the application running within the focused app panel.
 - **Notification:** A message sent to a specific user, team, or view from an Administrator or an app that has been given permission.
 - **Permission:** A key/value pair that can be created and used by any application given permission within the system. A permission can be assigned to a user or a team. Some permissions such as system admin are read-only.
 - **Role:** A set of permissions that can be grouped together and assigned to a user or team.
