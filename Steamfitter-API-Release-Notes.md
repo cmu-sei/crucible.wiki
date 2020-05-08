@@ -1,3 +1,22 @@
+## Version 1.1.7
+
+> This version requires **player.api 1.0.3** or greater.
+
+### Enhancement Details
+
+- There are no enhancement details to report in version 1.1.7.
+
+### Fix Details
+
+- Fixed issue where subtasks were not getting executed properly.
+- Fixed issue where communication with the `player.api` did not happen properly over `https:` and therefore got rejected.
+- Calling `getMyExercises` from `Player.api` instead of `getExercises`.
+- Now properly fail if no tasks created when calling Foreman.
+
+### Known Issues
+
+There are no known issues to report in version 1.1.7.
+
 ## Version [1.1.5](https://github.com/cmu-sei/crucible/releases/tag/steamfitter-api-1.1.5)
 
 ### Enhancement Details
