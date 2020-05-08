@@ -1,5 +1,19 @@
 Contains enhancements, fixes, and known issues for the Player application.
 
+## Version 1.0.3
+
+### Enhancement Details
+
+- No enhancement details to report in version 1.0.3.
+
+### Fix Details
+
+- Fixed blank application name, if name set in application template.
+
+### Known Issues
+
+There are no known issues to report in version 1.0.3.
+
 ## Version 1.0.2
 
 ### Enhancement Details
