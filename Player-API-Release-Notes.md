@@ -1,5 +1,23 @@
 Contains enhancements, fixes, and known issues for the Player API.
 
+## Version 1.0.3
+
+### Enhancement Details
+
+- There are no enhancement details to report in version 1.0.3.
+
+### Fix Details
+
+- Fixed issue where exercise clone duplicated applications when application names were not set.
+- Fixed returning 204 with null data when getting views for Steamfitter.
+
+### Known Issues
+
+- There are no known issues to report in version 1.0.3.
+
+
+
+
 ## Version 1.0.1
 
 ### Enhancement Details
