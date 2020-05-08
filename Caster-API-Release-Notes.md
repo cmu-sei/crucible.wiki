@@ -1,18 +1,3 @@
-## Version 1.1.9
-
-### Enhancement Details
-
-- Added validation checks for workspace names.
-- Added module sorting by release date.
-
-### Fix Details
-
-- Fixed issue where dynamic host workspace run failed when string indexed resource was present.
-
-### Known Issues
-
-- There are no known issues to report in version 1.1.9.
-
 ## Version [1.1.6](https://github.com/cmu-sei/crucible/tree/caster-api-1.1.6)
 
 ### Enhancement Details
