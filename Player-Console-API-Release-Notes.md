@@ -1,16 +1,32 @@
+## Version 1.0.4
+
+> **Breaking change!** `VmOptions.ApiUrl` no longer needs `/vm/api` at the end and must be changed when updating.
+
+### Enhancement Details
+
+- Switched from manually created `HttpClient` to generated `IS3VmApiClient` with `HttpClientFactory` and dependency injection.
+
+### Fix Details
+
+- There are no fix details to report in version 1.0.4.
+
+### Known Issues
+
+- There are no known issues to report in version 1.0.4.
+
 ## Version 1.0.2
 
 ### Enhancement Details
 
-No enhancement details to report in version 1.0.2.
+- No enhancement details to report in version 1.0.2.
 
 ### Fix Details
 
-Requesting a Virtual Machine no longer produces an error if it has unavailable networks.
+- Requesting a Virtual Machine no longer produces an error if it has unavailable networks.
 
 ### Known Issues
 
-There are no known issues to report in version 1.0.2.
+- There are no known issues to report in version 1.0.2.
 
 ## Version 1.0.0
 
