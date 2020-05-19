@@ -1,4 +1,4 @@
-## Version 1.1.7
+## Version [1.1.7](https://github.com/cmu-sei/crucible/releases/tag/steamfitter-api-1.1.7)
 
 This version requires `player.api 1.0.3` or greater.
 
