@@ -1,4 +1,4 @@
-## Version 1.0.6
+## Version [1.0.6](hhttps://github.com/cmu-sei/crucible/releases/tag/alloy-ui-1.0.6)
 
 ### Enhancement Details
 
@@ -12,7 +12,7 @@
 
 - There are no known issues to report in version 1.0.6.
 
-## Version [1.0.5](https://github.com/cmu-sei/crucible/wiki/Alloy-UI-Release-Notes)
+## Version [1.0.5](hhttps://github.com/cmu-sei/crucible/releases/tag/alloy-ui-1.0.5)
 
 ### Enhancement Details
 
