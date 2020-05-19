@@ -1,3 +1,19 @@
+## Version 1.1.10
+
+### Enhancement Details
+
+- Added validation checks for workspace names.
+- Added module sorting by release date.
+- Included support for adding a `vsphere_virtual_machine` to multiple teams.
+
+### Fix Details
+
+- Fixed issue where dynamic host workspace run failed when string indexed resource was present.
+
+### Known Issues
+
+- There are no known issues to report in version 1.1.10.
+
 ## Version [1.1.6](https://github.com/cmu-sei/crucible/tree/caster-api-1.1.6)
 
 ### Enhancement Details
