@@ -3,6 +3,7 @@ Contains enhancements, fixes, and known issues for the Player API.
 ## Version 1.0.3
 
 ### Enhancement Details
+
 - There are no enhancement details to report in version 1.0.3.
 
 ### Fix Details
