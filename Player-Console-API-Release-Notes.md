@@ -1,4 +1,4 @@
-## Version 1.0.4
+## Version [1.0.4](https://github.com/cmu-sei/crucible/releases/tag/console-api-1.0.4)
 
 > **Breaking change!** `VmOptions.ApiUrl` no longer needs `/vm/api` at the end and must be changed when updating.
 
