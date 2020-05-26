@@ -1,3 +1,17 @@
+## Version [1.2.6](https://github.com/cmu-sei/crucible/releases/tag/caster-ui-1.2.6)
+
+### Enhancement Details
+
+- 
+
+### Fix Details
+
+- 
+
+### Known Issues
+
+There are no known issues to report in version 1.2.6.
+
 ## Version [1.2.5](https://github.com/cmu-sei/crucible/releases/tag/caster-ui-1.2.5)
 
 ### Enhancement Details
