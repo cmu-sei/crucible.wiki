@@ -1,3 +1,17 @@
+## Version [1.1.11](https://github.com/cmu-sei/crucible/tree/caster-api-1.1.11)
+
+### Enhancement Details
+
+- 
+
+### Fix Details
+
+- 
+
+### Known Issues
+
+- There are no known issues to report in version 1.1.11.
+
 ## Version [1.1.10](https://github.com/cmu-sei/crucible/tree/caster-api-1.1.10)
 
 ### Enhancement Details
