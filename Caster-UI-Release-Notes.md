@@ -1,4 +1,5 @@
 ## Version [1.2.6](https://github.com/cmu-sei/crucible/releases/tag/caster-ui-1.2.6)
+>Version 1.2.6 requires Caster.Api version 1.1.11 or later.
 
 ### Enhancement Details
 
