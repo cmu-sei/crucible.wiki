@@ -40,7 +40,15 @@ A *workspace* represents a specific instance of a deployed Terraform configurati
 
 Workspaces can contain files, which extend the configuration of the directory for that specific workspace. This might include files specifying values for variables defined in the directory, or additional resources to be deployed only for that workspace.
 
-A Workspace also has a list of *runs*, explained below.
+A workspace is where users:
+
+- Create an instance of a Terraform configuration
+- Run their plans (_Runs_ are a specific instance of a Terraform plan; explained below)
+- Manage the differences and the variables in their environments
+
+Users can access workspaces from a project's navigation pane in Caster. Users can add additional files, but _not_ additional directories, to a workspace. The workspace view allows users to see all the runs that have been planned and applied. Runs shaded in red are destroyed operations, while runs in white signify various other status classifications.
+
+Users can `Plan`, `Destroy`, `Apply`, `Taint` and `Reject` operations in real time in the workspace view.
 
 ### Run (contains *Plan* and *Apply*)
 
