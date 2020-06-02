@@ -3,7 +3,11 @@
 
 ### Enhancement Details
 
-- Added the ability for System Administrators to prevent workspace operations.  This will prevent users from starting workspace actions immediately prior to system maintenance. 
+- Added the ability for System Administrators to prevent workspace operations.  This prevents users from starting workspace actions immediately prior to system maintenance.
+
+### Fix Details
+
+There are no fix details to report in version 1.2.6. 
 
 ### Known Issues
 
