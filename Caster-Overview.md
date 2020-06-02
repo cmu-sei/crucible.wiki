@@ -5,6 +5,7 @@ Caster is meant to provide a web interface that gives exercise developers a powe
 Initial versions of Caster focus on a web front-end for raw Terraform configurations and outputs. This gives advanced developers easier access to a powerful deployment tool. Targeted improvements to the experience for these users will be made in the future. Eventually, this system will be used to underpin a more user-friendly interface that will allow configurations to be pieced together with less or no writing of Terraform code directly. 
 
 The ultimate goal is to create a tool that gives advanced users the power and flexibility that they desire, while also allowing novice users to take advantage of complex topologies created by advanced users or create their own simple ones easily.
+
 ### Terraform Documentation
 
 For more information on native Terraform constructs used in Caster, please refer to the [Terraform documentation](https://www.terraform.io/docs/index.html).
@@ -13,7 +14,13 @@ For more information on native Terraform constructs used in Caster, please refer
 
 ### Project
 
-The top-level construct in Caster is called a *project*. The project contains the configuration and state of a set of environments within Caster. The main screen of Caster displays a list of the projects available and allows a user to create a new one.
+The top-level construct in Caster is called a *project*. The _project_ is a way to organize and categorize similar environments for multiple workspaces and directories within Caster. The main screen of Caster displays a list of the projects available and allows a user to create a new one.
+
+A project is meant to:
+- Categorize large events (like Gaining Cyber Dominance, Cybercom, CyberFlag or MCCORC)
+- House directories, workspaces and sub-directories
+
+Users can add new projects, name projects, and save projects. A project's landing page in Caster has a navigation panel for easy movement within the project's files, workspaces, and directories. Projects can also be exported.
 
 ### Directory
 
