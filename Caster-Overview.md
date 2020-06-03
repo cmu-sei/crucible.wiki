@@ -56,7 +56,14 @@ A *run* is a specific instance of the Terraform *plan* and *apply* process for a
 
 #### Terraform: Plan and Apply
 
-*Plan* and *apply* are specific Terraform terminologies. Every run is made up of a plan and an apply step. Clicking Plan will create a new Run and execute the "terraform plan" command on the given configuration. This raw Terraform output is shown to the user, describing what actions Terraform will take. Exactly what resources will be created (virtual machines, networks, etc), what will be changed, and what will be destroyed is shown. 
+*Plan* and *apply* are specific Terraform terminologies. Every run is made up of a plan and an apply step. Clicking Plan will create a new Run and execute the "terraform plan" command on the given configuration. This raw Terraform output is shown to the user, and describes:
+
+- What actions Terraform will take
+- What resources will be created
+- What resources will be changed
+- What resources will be destroyed
+
+A plan shows the user what is going to be deployed.
 
 This output always ends with a summary of the form `Plan: x to add, y to change, z to destroy`. The user reviews this and chooses to apply or reject the plan. 
 - Choosing **apply** creates an apply for the run and executes `terraform apply` on the previously generated plan. This causes Terraform to actually make the changes described. 
