@@ -73,9 +73,6 @@ This output always ends with a summary of the form `Plan: x to add, y to change,
 
 - Choosing **apply** creates an apply for the run and executes `terraform apply` on the previously generated plan. This causes Terraform to actually make the changes described. 
 - Choosing **reject** invalidates the plan. No changes are made to the infrastructure. 
-#### Terraform: Destroy
-
-Selecting destroy instead of plan is largely the same, except the plan generated is one that will destroy all of the previously deployed resources in the workspace, rather than making the infrastructure match the current configuration.
 
 ##### Apply
 
@@ -85,6 +82,10 @@ _Apply_ takes a run, executes `Terraform apply` on the previously generated plan
 - Releases plan tools such as network resources and virtual machines into VCenter
 
 Within the workspace view users can see all the runs that have been planned and applied.
+
+#### Terraform: Destroy
+
+Selecting destroy instead of plan is largely the same, except the plan generated is one that will destroy all of the previously deployed resources in the workspace, rather than making the infrastructure match the current configuration.
 
 >**Note:** If a resource is defined in the configuration and created in a run and then deleted from the configuration, it is destroyed upon the next plan or destroy run. This is because a Terraform run always tries to match the infrastructure to the current configuration. 
 
