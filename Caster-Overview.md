@@ -93,6 +93,10 @@ Selecting destroy instead of plan is largely the same, except the plan generated
 >Developers may wish to break up large deployments into multiple directories and workspaces to operate on different parts of the deployments simultaneously. 
 >For example: User enclaves may be broken out so developers can perform actions on other parts of a network without (potentially) waiting a long time to redeploy user machines.
 
+The workspace view allows users to see a table with all the runs that have been planned and applied within that directory. Runs highlighted in red are destroyed operations.
+
+Within the workspace view users can click `Destroy` to destroy live Terraform applications.
+
 This infrastructure as code approach is different than many developers may be used to. The general approach here is to define a configuration and apply it in its entirety, rather than selecting individual pieces to be deployed. There are some ways to target individual pieces of a configuration, but they are recommended by Terraform to be the exception rather than the rule and are not yet fully implemented in Caster.
 
 #### Taint
