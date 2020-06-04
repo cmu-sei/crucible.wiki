@@ -85,7 +85,7 @@ Within the workspace view users can see all the runs that have been planned and 
 
 #### Terraform: Destroy
 
-Selecting destroy instead of plan is largely the same, except the plan generated is one that will destroy all of the previously deployed resources in the workspace, rather than making the infrastructure match the current configuration.
+Selecting destroy instead of plan is largely the same, except the plan generated is one that will destroy all of the previously deployed resources in the workspace, rather than making the infrastructure match the current configuration. That is, _Destroy_ creates a plan that will destroy all of the previously deployed resources in a workspace.
 
 >**Note:** If a resource is defined in the configuration and created in a run and then deleted from the configuration, it is destroyed upon the next plan or destroy run. This is because a Terraform run always tries to match the infrastructure to the current configuration. 
 
