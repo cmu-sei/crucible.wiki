@@ -95,6 +95,19 @@ Selecting destroy instead of plan is largely the same, except the plan generated
 
 This infrastructure as code approach is different than many developers may be used to. The general approach here is to define a configuration and apply it in its entirety, rather than selecting individual pieces to be deployed. There are some ways to target individual pieces of a configuration, but they are recommended by Terraform to be the exception rather than the rule and are not yet fully implemented in Caster.
 
+#### Taint
+
+_Taint_ is a flag on a resource that tells Terraform to destroy and recreate a new instance on the next plan-and-apply cycle.
+
+Taint allows users to redeploy resources. For example, if a user needs to redeploy a series of virtual machines, the user can:
+
+1. Raint these resources
+2. Run another plan-and-apply cycle that will redeploy the instance as if it was new from a template
+
+Some resources can't be tainted, however. 
+
+Users can taint resources within the workspace view. Once a resource is tainted it will display in red shading. Users can also easily access the `Untaint` command while in workspace view before running another plan-and-apply cycle if they change their mind and decide to keep the resource.
+
 ### File
 *Files* represent text files that will eventually be put onto a file system and used with the Terraform command line tool. Files can be named and edited through Caster, but file extensions are important and have specific meaning to Terraform. 
 
