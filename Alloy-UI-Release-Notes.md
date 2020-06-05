@@ -1,3 +1,20 @@
+## Version 2.0.0
+
+### Enhancement Details
+
+- Nouns (i.e., terminology) have been updated in all Crucible apps.
+- Improved application cleanup when a failure occurs has been implemented.
+- The number of API calls made has been greatly reduced.
+- Auto-end has been added to Alloy when an event fails.
+
+### Fix Details
+
+There are no fix details to report in version 2.0.0.
+
+### Known Issues
+
+There are no known issues to report in version 2.0.0.
+
 ## Version [1.0.6](https://github.com/cmu-sei/crucible/releases/tag/alloy-ui-1.0.6)
 
 ### Enhancement Details
