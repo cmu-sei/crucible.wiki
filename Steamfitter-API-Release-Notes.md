@@ -1,3 +1,18 @@
+## Version 2.0.0
+
+### Enhancement Details
+
+- Nouns (i.e., terminology) have been updated in all Crucible apps.
+- Permissions to prevent execution of tasks on VMs for which the user does not have Player access have been implemented.
+
+### Fix Details
+
+There are no fix details to report in version 2.0.0.
+
+### Known Issues
+
+There are no known issues to report in version 2.0.0.
+
 ## Version [1.1.7](https://github.com/cmu-sei/crucible/releases/tag/steamfitter-api-1.1.7)
 
 This version requires `player.api 1.0.3` or greater.
