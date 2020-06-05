@@ -1,1 +1,15 @@
-Contains enhancements, fixes, and known issues for the virtual machine application used inside of Player to display VMs. 
+Contains enhancements, fixes, and known issues for the virtual machine application used inside of Player to display VMs.
+
+## Version 2.0.0
+
+### Enhancement Details
+
+Nouns (i.e., terminology) have been updated in all Crucible apps.
+
+### Fix Details
+
+There are no fix details to report in version 2.0.0.
+
+### Known Issues
+
+There are no known issues to report in version 2.0.0.
