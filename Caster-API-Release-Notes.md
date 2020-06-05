@@ -1,3 +1,18 @@
+## Version 2.0.0
+
+### Enhancement Details
+
+- Nouns (i.e., terminology) have been updated in all Crucible apps.
+- Improved error handling when saving state has been implemented.
+
+### Fix Details
+
+There are no fix details to report in version 2.0.0.
+
+### Known Issues
+
+There are no known issues to report in version 2.0.0.
+
 ## Version [1.1.11](https://github.com/cmu-sei/crucible/tree/caster-api-1.1.11)
 
 ### Enhancement Details
