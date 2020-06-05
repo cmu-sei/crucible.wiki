@@ -1,3 +1,19 @@
+## Version 2.0.0
+
+### Enhancement Details
+
+- Nouns (i.e., terminology) have been updated in all Crucible apps.
+- View dropdown is now sorted alphabetically.
+
+### Fix Details
+
+- Edit modal dialogs no longer close when clicking outside of them.
+- Fixed an issue where VMs were duplicated in the selected list when moving between sections.
+
+### Known Issues
+
+There are no known issues to report in version 2.0.0.
+
 ## Version [1.0.3](https://github.com/cmu-sei/crucible/wiki/Steamfitter-UI-Release-Notes)
 
 ### Enhancement Details
