@@ -1,3 +1,17 @@
+## Version 2.0.0
+
+### Enhancement Details
+
+Nouns (i.e., terminology) have been updated in all Crucible apps.
+
+### Fix Details
+
+There are no fix details to report in version 2.0.0.
+
+### Known Issues
+
+There are no known issues to report in version 2.0.0.
+
 ## Version [1.0.4](https://github.com/cmu-sei/crucible/releases/tag/console-api-1.0.4)
 
 > **Breaking change!** `VmOptions.ApiUrl` no longer needs `/vm/api` at the end and must be changed when updating.
