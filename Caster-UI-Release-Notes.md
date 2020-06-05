@@ -5,12 +5,12 @@
 - Nouns (i.e., terminology) have been updated in all Crucible apps.
 - Theming, including dark mode, has been added.
 - Improved error handling when saving state has been implemented.
--   Upgraded to Angular Version 9.
+- Upgraded to Angular Version 9.
 
 ### Fix Details
 
-fixed issue where sometimes the first file doesn't load
-fixed a bug where a file that was deleted but still open couldn't be closed
+- Fixed an issue where sometimes the first file did not load.
+- Fixed an issue where a file that was deleted but still open couldn't be closed.
 
 ### Known Issues
 
