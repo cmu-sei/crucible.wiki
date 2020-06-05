@@ -1,4 +1,20 @@
 <!--- ### Enhancement Details ### Fix Details ### Known Issues Detected --->
+## Version 2.0.0
+
+>Breaking change: Improved application cleanup when a failure occurs has been implemented. `ApiClientFailureMaxRetries`  and `ApiClientLaunchFailureMaxRetries` removed; `ApiClientEndFailureMaxRetries` added.
+
+### Enhancement Details
+
+- Nouns (i.e., terminology) have been updated in all Crucible apps.
+
+### Fix Details
+
+-   Application is now able to recover from intermittent database connectivity issues.
+- Upgraded from .NET 2.2 to .NET 3.1.
+
+### Known Issues
+
+There are no known issues to report in version 2.0.0.
 
 ## Version [1.0.4](https://github.com/cmu-sei/crucible/releases/tag/alloy-api-1.0.4)
 
