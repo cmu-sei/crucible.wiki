@@ -1,3 +1,21 @@
+## Version 2.0.0
+
+### Enhancement Details
+
+- Nouns (i.e., terminology) have been updated in all Crucible apps.
+- Theming, including dark mode, has been added.
+- Improved error handling when saving state has been implemented.
+-   Upgraded to Angular Version 9.
+
+### Fix Details
+
+fixed issue where sometimes the first file doesn't load
+fixed a bug where a file that was deleted but still open couldn't be closed
+
+### Known Issues
+
+There are no known issues to report in version 2.0.0.
+
 ## Version [1.2.6](https://github.com/cmu-sei/crucible/releases/tag/caster-ui-1.2.6)
 >Version 1.2.6 requires Caster.Api version 1.1.11 or later.
 
