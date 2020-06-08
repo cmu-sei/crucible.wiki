@@ -1,4 +1,5 @@
 <!--- ### Enhancement Details ### Fix Details ### Known Issues Detected --->
+
 ## Version 2.0.0
 
 >Breaking change: Improved application cleanup when a failure occurs has been implemented. `ApiClientFailureMaxRetries`  and `ApiClientLaunchFailureMaxRetries` removed; `ApiClientEndFailureMaxRetries` added.
