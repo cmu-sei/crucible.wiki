@@ -1,5 +1,7 @@
 ## Version [2.0.0](https://github.com/cmu-sei/crucible/releases/tag/caster-ui-2.0.0)
 
+We recommend upgrading all Crucible apps to version 2.0.0. 
+
 ### Enhancement Details
 
 - Nouns (i.e., terminology) have been updated in all Crucible apps.
