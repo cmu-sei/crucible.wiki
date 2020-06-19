@@ -1,6 +1,6 @@
 Contains enhancements, fixes, and known issues for the Player API.
 
-## Version 2.0.0
+## Version [2.0.0](https://github.com/cmu-sei/crucible/releases/tag/player-api-2.0.0)
 
 ### Enhancement Details
 
