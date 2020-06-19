@@ -1,4 +1,4 @@
-## Version 2.0.0
+## Version [2.0.0](https://github.com/cmu-sei/crucible/releases/tag/steamfitter-ui-2.0.0)
 
 ### Enhancement Details
 
@@ -14,7 +14,7 @@
 
 There are no known issues to report in version 2.0.0.
 
-## Version [1.0.3](https://github.com/cmu-sei/crucible/wiki/Steamfitter-UI-Release-Notes)
+## Version [1.0.3](https://github.com/cmu-sei/crucible/releases/tag/steamfitter-ui-1.0.3)
 
 ### Enhancement Details
 
