@@ -2,7 +2,7 @@
 
 ## Version 1.0.3
 
->Breaking change: Prior to updating, you must go into the osTicket plugin and save the value `Exercise GUID`. After updating, paste the value from *before* into the `View GUID` field and **Save**.
+>**Breaking Change!** Prior to updating, you must go into the osTicket plugin and save the value `Exercise GUID`. After updating, paste the value from *before* into the `View GUID` field and **Save**.
 
 ### Enhancement Details
 
