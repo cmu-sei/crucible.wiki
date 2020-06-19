@@ -1,6 +1,6 @@
 <!--- ### Enhancement Details ### Fix Details ### Known Issues Detected --->
 
-## Version 2.0.1
+## Version [2.0.1](https://github.com/cmu-sei/crucible/releases/tag/alloy-api-2.0.1)
 
 >Breaking change: Improved application cleanup when a failure occurs has been implemented. `ApiClientEndFailureMaxRetries`  and `ApiClientLaunchFailureMaxRetries` added; `ApiClientFailureMaxRetries` removed.
 
