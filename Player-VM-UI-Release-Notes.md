@@ -1,6 +1,6 @@
 Contains enhancements, fixes, and known issues for the virtual machine application used inside of Player to display VMs.
 
-## Version 2.0.0
+## Version [2.0.0](https://github.com/cmu-sei/crucible/releases/tag/vm-ui-2.0.0)
 
 ### Enhancement Details
 
