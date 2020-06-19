@@ -12,7 +12,7 @@ We recommend upgrading all Crucible apps to version 2.0.0.
 
 ### Fix Details
 
--   Application is now able to recover from intermittent database connectivity issues.
+- Application is now able to recover from intermittent database connectivity issues.
 - Upgraded from .NET 2.2 to .NET 3.1.
 
 ### Known Issues
