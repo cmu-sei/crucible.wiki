@@ -1,5 +1,7 @@
 ## Version [2.0.0](https://github.com/cmu-sei/crucible/releases/tag/steamfitter-api-2.0.0)
 
+>**Breaking change!** `DispatchTaskProcessIntervalMilliseconds` becomes `TaskProcessIntervalMilliseconds`, and `DispatchTaskProcessMaxWaitSeconds` becomes `TaskProcessMaxWaitSeconds`.
+
 ### Enhancement Details
 
 - Nouns (i.e., terminology) have been updated in all Crucible apps.
