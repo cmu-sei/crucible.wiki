@@ -1,4 +1,4 @@
-## Version [2.0.0](https://github.com/cmu-sei/crucible/releases/tag/alloy-ui-2.0.0)
+## Version [2.0.1](https://github.com/cmu-sei/crucible/releases/tag/alloy-ui-2.0.1)
 
 We recommend upgrading all Crucible apps to version 2.0.0. 
 
@@ -11,11 +11,11 @@ We recommend upgrading all Crucible apps to version 2.0.0.
 
 ### Fix Details
 
-There are no fix details to report in version 2.0.0.
+There are no fix details to report in version 2.0.1.
 
 ### Known Issues
 
-There are no known issues to report in version 2.0.0.
+There are no known issues to report in version 2.0.1.
 
 ## Version [1.0.6](https://github.com/cmu-sei/crucible/releases/tag/alloy-ui-1.0.6)
 
