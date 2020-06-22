@@ -6,7 +6,14 @@ We recommend upgrading all Crucible apps to version 2.0.0.
 
 ### Enhancement Details
 
-Nouns (i.e., terminology) have been updated in all Crucible apps.
+Nouns (i.e., terminology) have been updated in all Crucible apps. 
+
+#### Related to the terminology updates: 
+
+After deploying Player UI version 2.0.0, the following changes must be made to application templates in the Player UI Admin area:
+
+- Dashboard (Alloy) URL changes: `exercise/{exerciseId}` to `view/{viewId}`
+- VirtualMachines and workstation application URL changes: `exercises` to `views`
 
 ### Fix Details
 
