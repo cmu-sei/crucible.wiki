@@ -8,7 +8,7 @@ We recommend upgrading all Crucible apps to version 2.0.0.
 
 Nouns (i.e., terminology) have been updated in all Crucible apps. 
 
-#### Related to the terminology updates: 
+>#### Related to the terminology updates: 
 
 After deploying Player UI version 2.0.0, the following changes must be made to application templates in the Player UI Admin area:
 
