@@ -1,3 +1,25 @@
+## Version 2.0.1
+
+>**Breaking Change:** System Administrator needs to add multiple files into Stackstorm. 
+- `/opt/stackstorm/packs/vsphere/actions/get_vms_with_uuid.py`
+- `/opt/stackstorm/packs/vsphere/actions/get_vms_with_uuid.yaml`
+- `/opt/stackstorm/packs/vsphere/actions/guest_process_run_fast.py`
+- `/opt/stackstorm/packs/vsphere/actions/guest_process_run_fast.yaml`
+
+### Enhancement Details
+
+- Steamfitter now provides real-time updates of Scenario Templates, Scenarios, Tasks, and Results.
+- Individual VM results are now available in real-time instead of waiting for all VMs to return a result before displaying.
+- Steamfitter API project was updated to .NET Core 3.1.
+
+### Fix Details
+
+There are no fix details to report in version 2.0.1.
+
+### Known Issues
+
+There are no known issues to report in version 2.0.1.
+
 ## Version [2.0.0](https://github.com/cmu-sei/crucible/releases/tag/steamfitter-api-2.0.0)
 
 We recommend upgrading all Crucible apps to version 2.0.0. 
