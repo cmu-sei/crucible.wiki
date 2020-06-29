@@ -1,4 +1,4 @@
-## Version 2.0.1
+## Version [2.0.1](https://github.com/cmu-sei/crucible/releases/tag/steamfitter-api-2.0.1)
 
 >**Breaking Change:** System Administrator needs to add multiple files into Stackstorm. 
    >- `/opt/stackstorm/packs/vsphere/actions/get_vms_with_uuid.py`
