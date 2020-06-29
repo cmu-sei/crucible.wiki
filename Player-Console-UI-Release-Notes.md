@@ -1,4 +1,4 @@
-## Version 2.1.0
+## Version [2.1.0](https://github.com/cmu-sei/crucible/releases/tag/console-ui-2.1.0)
 
 >Player Console UI 2.1.0 requires Player VM API 2.1.0.
 
