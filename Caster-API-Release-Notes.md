@@ -1,3 +1,17 @@
+## Version 2.0.1
+
+### Enhancement Details
+
+There are no enhancement details to report in version 2.0.1.
+
+### Fix Details
+
+Issue fixed to avoid deleting a VM from Player if no `team_id` variable is specified.
+
+### Known Issues
+
+There are no known issues to report in version 2.0.1.
+
 ## Version [2.0.0](https://github.com/cmu-sei/crucible/tree/caster-api-2.0.0)
 
 We recommend upgrading all Crucible apps to version 2.0.0. 
