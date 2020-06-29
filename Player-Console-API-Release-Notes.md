@@ -1,3 +1,5 @@
+## Console API Deprecated
+
 ***The Console API is no longer used*** and should be removed from the environment when migrating to [VM API 2.1.0.](https://github.com/cmu-sei/crucible/wiki/Player-VM-API--Release-Notes) The Console API project has been merged into the [VM API](https://github.com/cmu-sei/crucible/wiki/Player-VM-API--Release-Notes).  
 
 ## Version [2.0.0](https://github.com/cmu-sei/crucible/releases/tag/console-api-2.0.0)
