@@ -1,4 +1,4 @@
-## Version 2.0.1
+## Version [2.0.1](https://github.com/cmu-sei/crucible/releases/tag/steamfitter-ui-2.0.1)
 
 >Steamfitter UI 2.0.1 requires Steamfitter API 2.0.1 or greater.
 
