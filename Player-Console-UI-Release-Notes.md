@@ -1,3 +1,21 @@
+## Version 2.1.0
+
+>Player Console UI 2.1.0 requires Player VM API 2.1.0.
+
+### Enhancement Details
+
+- Users now have the option to shutdown the guest OS.
+- Users now have the option to maximize their VM console.
+- Player Console project upgraded to [Angular 9](https://angular.io/).
+
+### Fix Details
+
+- Fixed an issue where when **Copy** was selected, all users viewing that VM received the broadcast message.  Now, only the user who selected **Copy** receives the message.
+ 
+### Known Issues
+
+There are no known issues to report in version 2.1.0.
+
 ## Version [2.0.0](https://github.com/cmu-sei/crucible/releases/tag/console-ui-2.0.0)
 
 We recommend upgrading all Crucible apps to version 2.0.0. 
