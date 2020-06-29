@@ -1,5 +1,21 @@
 Contains enhancements, fixes, and known issues for the virtual machine application used inside of Player to display VMs.
 
+## Version 2.1.0
+
+>Player VM UI 2.1.0 requires Player VM API 2.1.0.
+
+### Enhancement Details
+
+Player VM UI can now control multiple VMs and provide enhanced features such as controlling power state.
+
+### Fix Details
+
+There are no fix details to report in version 2.1.0.
+
+### Known Issues
+
+There are no known issues to report in version 2.1.0.
+
 ## Version [2.0.0](https://github.com/cmu-sei/crucible/releases/tag/vm-ui-2.0.0)
 
 We recommend upgrading all Crucible apps to version 2.0.0.
