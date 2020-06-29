@@ -4,7 +4,7 @@ The Player VM API requires the Player VM UI version 2.1.0 and the Player Console
 
 ### Enhancement Details
 
->**Breaking Change!** The Console API project is now merged into the VM API. This allows VM UI to control multiple VMs and provide enhanced features such as controlling power state.  Because of this, the app-settings must be rearranged in order to incorporate the Console API settings into VM API.  Use the new `appsettings.json` file as a guide for the migration.
+>**Breaking Change!** The Console API project is now merged into the VM API. This allows the VM UI to control multiple VMs and provide enhanced features such as controlling power state.  Because of this, the app-settings must be rearranged in order to incorporate the Console API settings into VM API.  Use the new `appsettings.json` file as a guide for the migration.
 
 ### Fix Details
 
