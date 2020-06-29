@@ -1,3 +1,19 @@
+## Version 2.0.1
+
+>Steamfitter UI 2.0.1 requires Steamfitter API 2.0.1 or greater.
+
+### Enhancement Details
+
+Steamfitter now provides real-time updates of Scenario Templates, Scenarios, Tasks, and Results.
+
+### Fix Details
+
+There are no fix details to report in version 2.0.1.
+
+### Known Issues
+
+There are no known issues to report in version 2.0.1.
+
 ## Version [2.0.0](https://github.com/cmu-sei/crucible/releases/tag/steamfitter-ui-2.0.0)
 
 We recommend upgrading all Crucible apps to version 2.0.0. 
