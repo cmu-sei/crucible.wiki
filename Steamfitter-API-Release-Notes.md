@@ -1,10 +1,10 @@
 ## Version 2.0.1
 
 >**Breaking Change:** System Administrator needs to add multiple files into Stackstorm. 
-- `/opt/stackstorm/packs/vsphere/actions/get_vms_with_uuid.py`
-- `/opt/stackstorm/packs/vsphere/actions/get_vms_with_uuid.yaml`
-- `/opt/stackstorm/packs/vsphere/actions/guest_process_run_fast.py`
-- `/opt/stackstorm/packs/vsphere/actions/guest_process_run_fast.yaml`
+   - `/opt/stackstorm/packs/vsphere/actions/get_vms_with_uuid.py`
+   - `/opt/stackstorm/packs/vsphere/actions/get_vms_with_uuid.yaml`
+   - `/opt/stackstorm/packs/vsphere/actions/guest_process_run_fast.py`
+   - `/opt/stackstorm/packs/vsphere/actions/guest_process_run_fast.yaml`
 
 ### Enhancement Details
 
