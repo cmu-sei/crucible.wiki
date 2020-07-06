@@ -12,9 +12,6 @@ There are no fix details to report in version 2.1.1.
 
 There are no known issues to report in version 2.1.1.
 
-
-
-
 ## Version [2.1.0](https://github.com/cmu-sei/crucible/releases/tag/vm-api-2.1.0)
 
 The Player VM API requires the Player VM UI version 2.1.0 and the Player Console UI version 2.1.0.
