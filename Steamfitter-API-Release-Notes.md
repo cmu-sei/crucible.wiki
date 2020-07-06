@@ -1,3 +1,17 @@
+## Version [2.0.2](https://github.com/cmu-sei/crucible/releases/tag/steamfitter-api-2.0.2)
+
+### Enhancement Details
+
+Steamfitter now provides a view showing all VMs that a task ran against with result status and the ability to drill into individual VM status detail.
+
+### Fix Details
+
+There are no fix details to report in version 2.0.2.
+
+### Known Issues
+
+There are no known issues to report in version 2.0.2.
+
 ## Version [2.0.1](https://github.com/cmu-sei/crucible/releases/tag/steamfitter-api-2.0.1)
 
 >**Breaking Change:** System Administrator needs to add multiple files into Stackstorm. 
