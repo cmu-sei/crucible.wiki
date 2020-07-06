@@ -1,5 +1,23 @@
 Contains enhancements, fixes, and known issues for the Player application.
 
+## Version [2.0.2](https://github.com/cmu-sei/crucible/releases/tag/player-ui-2.0.2)
+
+### Enhancement Details
+
+* User theme switching has been enabled.
+* Multiple updates have been made to the **top bar** component.
+
+### Fix Details
+
+* Issue where team was blank for users on one team has been fixed.
+* Issue where teams appear for non-team members has been fixed.
+
+### Known Issues
+
+There are no known issues to report in version 2.0.2.
+
+
+
 ## Version [2.0.0](https://github.com/cmu-sei/crucible/releases/tag/player-ui-2.0.0)
 
 We recommend upgrading all Crucible apps to version 2.0.0. 
