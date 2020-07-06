@@ -1,3 +1,19 @@
+## Version [2.0.2](https://github.com/cmu-sei/crucible/releases/tag/steamfitter-ui-2.0.2)
+
+>Steamfitter UI 2.0.2 requires Steamfitter API 2.0.2 or greater.
+
+### Enhancement Details
+
+Steamfitter now provides a view showing all VMs that a task ran against with result status and ability to drill into individual VM status details.
+
+### Fix Details
+
+There are no fix details to report in version 2.0.2.
+
+### Known Issues
+
+There are no known issues to report in version 2.0.2.
+
 ## Version [2.0.1](https://github.com/cmu-sei/crucible/releases/tag/steamfitter-ui-2.0.1)
 
 >Steamfitter UI 2.0.1 requires Steamfitter API 2.0.1 or greater.
