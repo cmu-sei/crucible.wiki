@@ -2,7 +2,7 @@
 
 ### Enhancement Details
 
-Steamfitter now provides a view showing all VMs that a task ran against with result status and the ability to drill into individual VM status detail.
+Steamfitter now provides a view showing all VMs that a task ran against with result status and the ability to drill into individual VM status details.
 
 ### Fix Details
 
