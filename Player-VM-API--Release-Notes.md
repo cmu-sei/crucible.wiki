@@ -1,5 +1,7 @@
 ## Version [2.1.1](https://github.com/cmu-sei/crucible/releases/tag/vm-api-2.1.1)
 
+>The Player VM API 2.1.1 requires the Player VM UI version 2.1.1.
+
 ### Enhancement Details
 
 IP addresses added to vSphere VMs.
