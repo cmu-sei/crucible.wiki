@@ -1,5 +1,24 @@
 Contains enhancements, fixes, and known issues for the virtual machine application used inside of Player to display VMs.
 
+## Version [2.1.1](https://github.com/cmu-sei/crucible/releases/tag/vm-ui-2.1.0)
+
+>Player VM UI 2.1.1 requires Player VM API 2.1.1.
+
+### Enhancement Details
+
+Added the ability to search by IP address.
+
+### Fix Details
+
+There are no fix details to report in version 2.1.1.
+
+### Known Issues
+
+There are no known issues to report in version 2.1.1.
+
+
+
+
 ## Version [2.1.0](https://github.com/cmu-sei/crucible/releases/tag/vm-ui-2.1.0)
 
 >Player VM UI 2.1.0 requires Player VM API 2.1.0.
