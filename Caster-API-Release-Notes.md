@@ -1,3 +1,17 @@
+## Version [2.0.2](https://github.com/cmu-sei/crucible/tree/caster-api-2.0.2)
+
+### Enhancement Details
+
+Added flag for Terraform `redirectStandardError` in order to correctly parse Terraform when in Debug mode.
+
+### Fix Details
+
+There are no fix details to report in version 2.0.2.
+
+### Known Issues
+
+There are no known issues to report in version 2.0.2.
+
 ## Version [2.0.1](https://github.com/cmu-sei/crucible/tree/caster-api-2.0.1)
 
 ### Enhancement Details
