@@ -1,3 +1,12 @@
+## Version [2.0.1](https://github.com/cmu-sei/crucible/releases/tag/caster-ui-2.0.1)
+
+### Fix Details
+
+- Fixed an issue where a blank terminal window occurred.
+- Fixed an issue where locked workspace files were unable to be opened.
+
+There are no enhancement details or known issues to report in version 2.0.1.
+
 ## Version [2.0.0](https://github.com/cmu-sei/crucible/releases/tag/caster-ui-2.0.0)
 
 We recommend upgrading all Crucible apps to version 2.0.0. 
