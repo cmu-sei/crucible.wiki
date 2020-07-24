@@ -1,3 +1,16 @@
+## Version [2.0.3](https://github.com/cmu-sei/crucible/releases/tag/steamfitter-api-2.0.3)
+
+>Steamfitter API version 2.0.3 requires Steamfitter UI version 2.0.3.
+
+### Enhancement Details
+
+- The ability to create and execute a dependent task tree in the task builder then move or copy it to a scenario template or scenario has been added.
+- Task history filtering options are all functional in this release.
+- The ability to re-execute a task based on interval settings until a desired status is achieved has been added.
+- All task parameters are now displayed in both task and result details and password parameters are hidden.
+
+There are no fix details or known issues to report in version 2.0.3..
+
 ## Version [2.0.2](https://github.com/cmu-sei/crucible/releases/tag/steamfitter-api-2.0.2)
 
 ### Enhancement Details
