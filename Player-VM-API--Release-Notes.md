@@ -1,3 +1,15 @@
+## Version [2.1.2](https://github.com/cmu-sei/crucible/releases/tag/vm-api-2.1.2)
+
+>The Player VM API version 2.1.2 requires the Player VM UI version 2.1.2.
+
+### Enhancement Details
+
+- Added real-time updating of VMs.
+- Added ability to bulk power on/off VMs.
+- Added ability to shut down VMs.
+
+There are no fix details or known issues to report in version 2.1.2.
+
 ## Version [2.1.1](https://github.com/cmu-sei/crucible/releases/tag/vm-api-2.1.1)
 
 >The Player VM API version 2.1.1 requires the Player VM UI version 2.1.1.
