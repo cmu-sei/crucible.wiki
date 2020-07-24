@@ -1,3 +1,11 @@
+## Version 2.1.1
+
+### Enhancement Details
+
+An enhancement was made in ISO mounting. When listing ISOs to mount: ISOs from all views and teams that both the selected VM is a part of, and the calling user has access to, are displayed.
+
+There are no fix details or known issues to report in version 2.1.1.
+
 ## Version [2.1.0](https://github.com/cmu-sei/crucible/releases/tag/console-ui-2.1.0)
 
 >Player Console UI 2.1.0 requires Player VM API 2.1.0.
