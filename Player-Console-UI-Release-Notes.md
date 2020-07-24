@@ -1,4 +1,4 @@
-## Version 2.1.1
+## Version [2.1.1](https://github.com/cmu-sei/crucible/releases/tag/console-ui-2.1.1)
 
 ### Enhancement Details
 
