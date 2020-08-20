@@ -1,3 +1,29 @@
+## Version [2.0.5](https://github.com/cmu-sei/crucible/releases/tag/steamfitter-ui-2.0.5)
+
+There are no fix details or known issues to report in version 2.0.5.
+
+### Enhancement Details
+
+Added the ability to select multiple VMs at once.
+
+## Version [2.0.4](https://github.com/cmu-sei/crucible/releases/tag/steamfitter-ui-2.0.4)
+
+>Steamfitter UI 2.0.4 requires Steamfitter API 2.0.4.
+
+### Enhancement Details
+
+- Passwords no longer show in the task input strings.
+- Added the ability to create a new task from a result displayed on the **History** tab.
+
+### Fix Details
+
+- Fixed an issue where deleting a Scenario Template deleted the associated Scenarios.
+- Fixed an issue where deleting a Task deleted associated Results.
+
+### Known Issues
+
+There are no known issues to report in version 2.0.4.
+
 ## Version [2.0.3](https://github.com/cmu-sei/crucible/releases/tag/steamfitter-ui-2.0.3)
 
 >Steamfitter UI 2.0.3 requires Steamfitter API 2.0.3.
