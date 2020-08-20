@@ -1,3 +1,30 @@
+## Version [2.0.5](https://github.com/cmu-sei/crucible/releases/tag/steamfitter-api-2.0.5)
+
+There are no enhancement details or known issues to report in version 2.0.5.
+
+### Fix Details
+
+Fixed an issue where application did not restart if database was not ready.
+
+## Version [2.0.4](https://github.com/cmu-sei/crucible/releases/tag/steamfitter-api-2.0.4)
+
+>Steamfitter API version 2.0.4 **requires** Steamfitter UI version 2.0.4.
+
+### Enhancement Details
+
+- Tasks can now be (re)executed based upon interval settings until the desired result is achieved. 
+- Passwords no longer show in the task input strings.
+- Added ability to create a new task from a result displayed on the History tab.
+
+### Fix Details
+
+- Fixed an issue where deleting a Scenario Template deleted the associated Scenarios.
+- Fixed an issue where deleting a Task deleted associated Results.
+
+### Known Issues
+
+There are no known issues to report in version 2.0.4.
+
 ## Version [2.0.3](https://github.com/cmu-sei/crucible/releases/tag/steamfitter-api-2.0.3)
 
 >Steamfitter API version 2.0.3 requires Steamfitter UI version 2.0.3.
