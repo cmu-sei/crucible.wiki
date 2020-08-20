@@ -1,5 +1,21 @@
 Contains enhancements, fixes, and known issues for the Player application.
 
+## Version [2.0.4](https://github.com/cmu-sei/crucible/releases/tag/player-ui-2.0.4)
+
+>There are no enhancement details or known issues to report in version 2.0.4.
+
+### Fix Details
+
+Issue where the first application automatically opened when launching a view or switching teams has been fixed.
+
+## Version [2.0.3](https://github.com/cmu-sei/crucible/releases/tag/player-ui-2.0.3)
+
+>There are no enhancement details or known issues to report in version 2.0.3.
+
+### Fix Details
+
+Issue with **Up/Down** button and remove application instance has been fixed.
+
 ## Version [2.0.2](https://github.com/cmu-sei/crucible/releases/tag/player-ui-2.0.2)
 
 ### Enhancement Details
@@ -15,8 +31,6 @@ Contains enhancements, fixes, and known issues for the Player application.
 ### Known Issues
 
 There are no known issues to report in version 2.0.2.
-
-
 
 ## Version [2.0.0](https://github.com/cmu-sei/crucible/releases/tag/player-ui-2.0.0)
 
