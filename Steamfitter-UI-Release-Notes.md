@@ -8,7 +8,7 @@ Added the ability to select multiple VMs at once.
 
 ## Version [2.0.4](https://github.com/cmu-sei/crucible/releases/tag/steamfitter-ui-2.0.4)
 
->Steamfitter UI 2.0.4 requires Steamfitter API 2.0.4.
+>Steamfitter UI 2.0.4 **requires** Steamfitter API 2.0.4.
 
 ### Enhancement Details
 
