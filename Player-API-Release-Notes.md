@@ -1,5 +1,20 @@
 Contains enhancements, fixes, and known issues for the Player API.
 
+## Version [2.0.1](https://github.com/cmu-sei/crucible/releases/tag/player-api-2.0.1)
+
+### Enhancement Details
+
+- Endpoint added to retrieve role by its name.
+- Ability to create an Admin team when creating a View has been added.
+
+### Fix Details
+
+There are no fix details to report in version 2.0.1.
+
+### Known Issues
+
+There are no known issues to report in version 2.0.1.
+
 ## Version [2.0.0](https://github.com/cmu-sei/crucible/releases/tag/player-api-2.0.0)
 
 We recommend upgrading all Crucible apps to version 2.0.0. 
