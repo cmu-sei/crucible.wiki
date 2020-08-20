@@ -1,3 +1,20 @@
+## Version [2.1.0](https://github.com/cmu-sei/crucible/releases/tag/caster-ui-2.1.0)
+
+>Caster UI 2.1.0 **requires **Caster API 2.1.0.
+
+### Enhancement Details
+
+- Support for selecting Terraform version has been added.
+- Ability to resize and other terminal enhancements have been added.
+
+### Fix Details
+
+The theme issues that caused tool tips to be barely visible have been fixed.
+
+### Known Issues
+
+There are no known issues to report in version 2.1.0.
+
 ## Version [2.0.1](https://github.com/cmu-sei/crucible/releases/tag/caster-ui-2.0.1)
 
 ### Fix Details
