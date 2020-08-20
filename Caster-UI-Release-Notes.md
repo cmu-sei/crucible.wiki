@@ -1,6 +1,6 @@
 ## Version [2.1.0](https://github.com/cmu-sei/crucible/releases/tag/caster-ui-2.1.0)
 
->Caster UI 2.1.0 **requires **Caster API 2.1.0.
+>Caster UI 2.1.0 **requires** Caster API 2.1.0.
 
 ### Enhancement Details
 
