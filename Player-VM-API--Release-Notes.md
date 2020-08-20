@@ -1,3 +1,11 @@
+## Version [2.1.3](https://github.com/cmu-sei/crucible/releases/tag/vm-api-2.1.3)
+
+There are no enhancement details or known issues to report in version 2.1.3.
+
+### Fix Details
+
+Fixed an issue where application did not restart if database was not ready.
+
 ## Version [2.1.2](https://github.com/cmu-sei/crucible/releases/tag/vm-api-2.1.2)
 
 >The Player VM API version 2.1.2 requires the Player VM UI version 2.1.2.
