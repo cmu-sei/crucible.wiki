@@ -1,4 +1,10 @@
-<!--- ### Enhancement Details ### Fix Details ### Known Issues Detected --->
+## Version [2.0.2](https://github.com/cmu-sei/crucible/releases/tag/alloy-api-2.0.2)
+
+There are no enhancement details or known issues to report in version 2.0.2.
+
+### Fix Details
+
+Fixed an issue where application did not restart if database was not ready.
 
 ## Version [2.0.1](https://github.com/cmu-sei/crucible/releases/tag/alloy-api-2.0.1)
 
