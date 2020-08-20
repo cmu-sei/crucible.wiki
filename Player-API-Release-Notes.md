@@ -1,5 +1,19 @@
 Contains enhancements, fixes, and known issues for the Player API.
 
+## Version [2.0.2](https://github.com/cmu-sei/crucible/releases/tag/player-api-2.0.2)
+
+### Enhancement Details
+
+Added check to ensure Player roles must have a unique name.
+
+### Fix Details
+
+Fixed issue where application did not restart when database was not ready.
+
+### Known Issues
+
+There are no known issues to report in version 2.0.2.
+
 ## Version [2.0.1](https://github.com/cmu-sei/crucible/releases/tag/player-api-2.0.1)
 
 ### Enhancement Details
