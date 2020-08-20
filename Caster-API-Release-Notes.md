@@ -1,3 +1,27 @@
+## Version [2.1.0](https://github.com/cmu-sei/crucible/tree/caster-api-2.1.0)
+
+>Caster API 2.1.0 **requires** Caster UI 2.1.0.
+
+### Enhancement Details
+
+Support for selecting Terraform version has been added.
+
+### Fix Details
+
+Fixed an issue where the application did not restart if database was not ready.
+
+### Known Issues
+
+There are no known issues to report in version 2.1.0.
+
+## Version [2.0.3](https://github.com/cmu-sei/crucible/tree/caster-api-2.0.3)
+
+There are no enhancement details or known issues to report in version 2.0.3.
+
+### Fix Details
+
+An error that was misleading that occurred when using the Crucible Terraform provider with an empty Terraform configuration has been fixed.
+
 ## Version [2.0.2](https://github.com/cmu-sei/crucible/tree/caster-api-2.0.2)
 
 ### Enhancement Details
