@@ -1,3 +1,15 @@
+## Version [2.1.0](https://github.com/cmu-sei/crucible/releases/tag/steamfitter-ui-2.1.0)
+
+>Steamfitter UI 2.1.0 **requires** Steamfitter API 2.1.0.
+
+There are no fix details or known issues to report in version 2.1.0.
+
+### Enhancement Details
+
+Theme has been updated so that all Crucible apps have a consistent look.
+
+Administrators can now provide VM credentials for Steamfitter use.
+
 ## Version [2.0.5](https://github.com/cmu-sei/crucible/releases/tag/steamfitter-ui-2.0.5)
 
 There are no fix details or known issues to report in version 2.0.5.
