@@ -1,3 +1,11 @@
+## Version [2.2.0](https://github.com/cmu-sei/crucible/releases/tag/console-ui-2.2.0)
+
+There are no fix details or known issues to report in version 2.2.0.
+
+### Enhancement Details
+
+Theme has been updated so that all Crucible apps have a consistent look.
+
 ## Version [2.1.1](https://github.com/cmu-sei/crucible/releases/tag/console-ui-2.1.1)
 
 ### Enhancement Details
