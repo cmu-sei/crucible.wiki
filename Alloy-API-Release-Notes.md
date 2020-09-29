@@ -1,3 +1,11 @@
+## Version [2.0.3](https://github.com/cmu-sei/crucible/releases/tag/alloy-api-2.0.3)
+
+There are no enhancement details or known issues to report in version 2.0.3.
+
+### Fix Details
+
+Fixed an issue where deleting a player VM after the view was deleted caused permissions errors.
+
 ## Version [2.0.2](https://github.com/cmu-sei/crucible/releases/tag/alloy-api-2.0.2)
 
 There are no enhancement details or known issues to report in version 2.0.2.
