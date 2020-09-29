@@ -1,3 +1,18 @@
+## Version [2.1.0](https://github.com/cmu-sei/crucible/releases/tag/steamfitter-api-2.1.0)
+
+>Steamfitter API 2.1.0 requires Steamfitter UI 2.1.0. Also note: Foreman has been integrated into Steamfitter.
+
+### Enhancement Details
+
+- Scenarios now have the ability to expire.
+- Administrators can now provide VM credentials for Steamfitter use.
+
+### Fix Details
+
+- User results now show all results properly.
+
+There are no known issues to report in version 2.1.0.
+
 ## Version [2.0.5](https://github.com/cmu-sei/crucible/releases/tag/steamfitter-api-2.0.5)
 
 There are no enhancement details or known issues to report in version 2.0.5.
