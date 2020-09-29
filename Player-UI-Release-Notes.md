@@ -1,5 +1,15 @@
 Contains enhancements, fixes, and known issues for the Player application.
 
+## Version [2.1.0](https://github.com/cmu-sei/crucible/releases/tag/player-ui-2.1.0)
+
+There are no fix details or known issues to report in version 2.1.0.
+
+### Enhancement Details
+
+Theme has been updated so that all Crucible apps have a consistent look.
+
+An error message now displays when a user navigates to a view where they are not a member.
+
 ## Version [2.0.4](https://github.com/cmu-sei/crucible/releases/tag/player-ui-2.0.4)
 
 >There are no enhancement details or known issues to report in version 2.0.4.
